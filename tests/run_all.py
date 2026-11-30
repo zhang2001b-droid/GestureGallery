@@ -12,7 +12,10 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-PY = str(ROOT / ".venv" / "bin" / "python")
+# 本地跑用 .venv 里的解释器；CI（或任何没有 .venv 的环境）回退到当前解释器。
+# 写死 .venv 路径会让 GitHub Actions 直接失败（实测）。
+_venv_py = ROOT / ".venv" / "bin" / "python"
+PY = str(_venv_py) if _venv_py.exists() else sys.executable
 
 STEPS = [
     ("配置校验", [PY, str(HERE / "test_config.py")]),
