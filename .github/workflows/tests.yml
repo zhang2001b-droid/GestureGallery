@@ -9,7 +9,9 @@ jobs:
   offline-tests:
     # 需要 macOS：配置校验会 import actions.py（Quartz/AppKit），
     # 回放用例会 import gesture_daemon（cv2/mediapipe）。
-    runs-on: macos-14
+    # 用 macos-latest 而不是固定版本号：macos-14 已于 2026-11-02 退役，
+    # 标签不存在时任务会在排队阶段被直接取消（零步骤、几秒内），看起来像代码问题。
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
 
