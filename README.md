@@ -1,5 +1,7 @@
 # GestureGallery
 
+[![tests](https://github.com/zhang2001b-droid/GestureGallery/actions/workflows/tests.yml/badge.svg)](https://github.com/zhang2001b-droid/GestureGallery/actions/workflows/tests.yml)
+
 **Control the frontmost macOS app with hand gestures from a webcam.**
 Pinch to zoom, swipe to turn pages, drag a fist to pan, thumb-up for fullscreen,
 a V-sign to close a window. No cloud, no mouse.
