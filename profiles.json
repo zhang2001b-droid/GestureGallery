@@ -1,0 +1,268 @@
+{
+  "default": {
+    "zoom_in": {
+      "type": "key",
+      "key": "+",
+      "mods": [
+        "cmd"
+      ]
+    },
+    "zoom_out": {
+      "type": "key",
+      "key": "-",
+      "mods": [
+        "cmd"
+      ]
+    },
+    "next": {
+      "type": "key",
+      "key": "right"
+    },
+    "prev": {
+      "type": "key",
+      "key": "left"
+    },
+    "pan": {
+      "type": "scroll",
+      "gain": 1.2
+    },
+    "swipe_orient_invert": false,
+    "swipe_by": "orient",
+    "fullscreen": {
+      "type": "key",
+      "key": "f",
+      "mods": [
+        "ctrl",
+        "cmd"
+      ]
+    },
+    "close": {
+      "type": "key",
+      "key": "w",
+      "mods": [
+        "cmd"
+      ]
+    },
+    "video_fullscreen": {
+      "type": "none"
+    }
+  },
+  "gestures": {
+    "zoom_open": 0.5,
+    "zoom_out_peak": 0.1,
+    "zoom_gap": 0.35,
+    "pan_gain": 1.2,
+    "pan_smooth": 0.12,
+    "pan_deadzone": 0.0025,
+    "min_hand": 0.08,
+    "hand_min_m": 0.35,
+    "hand_max_m": 1.0,
+    "cover_pause_m": 0.3,
+    "depth_present_min": 30.0,
+    "depth_hysteresis": 5.0,
+    "static_hold": 0.5,
+    "victory_gap": 0.22
+  },
+  "presets": {
+    "viewer": {
+      "next": {
+        "key": "pagedown",
+        "type": "key"
+      },
+      "pan": {
+        "gain": 1.2,
+        "type": "scroll"
+      },
+      "prev": {
+        "key": "pageup",
+        "type": "key"
+      },
+      "swipe_by": "orient",
+      "swipe_orient_invert": false,
+      "zoom_in": {
+        "key": "+",
+        "mods": [
+          "cmd"
+        ],
+        "type": "key"
+      },
+      "zoom_out": {
+        "key": "-",
+        "mods": [
+          "cmd"
+        ],
+        "type": "key"
+      },
+      "fullscreen": {
+        "type": "key",
+        "key": "f",
+        "mods": [
+          "ctrl",
+          "cmd"
+        ]
+      },
+      "close": {
+        "type": "key",
+        "key": "w",
+        "mods": [
+          "cmd"
+        ]
+      },
+      "video_fullscreen": {
+        "type": "key",
+        "key": "f"
+      }
+    },
+    "photoshop": {
+      "next": {
+        "type": "none"
+      },
+      "pan": {
+        "button": "left",
+        "gain": 1.2,
+        "mods": [
+          "space"
+        ],
+        "type": "drag"
+      },
+      "prev": {
+        "type": "none"
+      },
+      "swipe_by": "orient",
+      "zoom_in": {
+        "key": "+",
+        "mods": [
+          "cmd"
+        ],
+        "type": "key"
+      },
+      "zoom_out": {
+        "key": "-",
+        "mods": [
+          "cmd"
+        ],
+        "type": "key"
+      },
+      "fullscreen": {
+        "type": "key",
+        "key": "f",
+        "mods": [
+          "ctrl",
+          "cmd"
+        ]
+      },
+      "close": {
+        "type": "key",
+        "key": "w",
+        "mods": [
+          "cmd"
+        ]
+      },
+      "video_fullscreen": {
+        "type": "none"
+      }
+    },
+    "cad": {
+      "next": {
+        "type": "none"
+      },
+      "pan": {
+        "button": "left",
+        "gain": 1.2,
+        "mods": [
+          "space"
+        ],
+        "type": "drag"
+      },
+      "prev": {
+        "type": "none"
+      },
+      "swipe_by": "orient",
+      "zoom_in": {
+        "lines": 3,
+        "type": "scroll"
+      },
+      "zoom_out": {
+        "lines": -3,
+        "type": "scroll"
+      },
+      "fullscreen": {
+        "type": "key",
+        "key": "f",
+        "mods": [
+          "ctrl",
+          "cmd"
+        ]
+      },
+      "close": {
+        "type": "key",
+        "key": "w",
+        "mods": [
+          "cmd"
+        ]
+      },
+      "video_fullscreen": {
+        "type": "none"
+      }
+    },
+    "silent": {
+      "next": {
+        "type": "none"
+      },
+      "pan": {
+        "type": "none"
+      },
+      "prev": {
+        "type": "none"
+      },
+      "swipe_by": "orient",
+      "zoom_in": {
+        "type": "none"
+      },
+      "zoom_out": {
+        "type": "none"
+      },
+      "fullscreen": {
+        "type": "none"
+      },
+      "close": {
+        "type": "none"
+      },
+      "video_fullscreen": {
+        "type": "none"
+      }
+    }
+  },
+  "apps": {
+    "com.apple.Preview": {
+      "extends": "viewer"
+    },
+    "com.apple.Safari": {
+      "extends": "viewer"
+    },
+    "com.google.Chrome": {
+      "extends": "viewer"
+    },
+    "com.microsoft.edgemac": {
+      "extends": "viewer"
+    },
+    "org.mozilla.firefox": {
+      "extends": "viewer"
+    },
+    "company.thebrowser.Browser": {
+      "extends": "viewer"
+    },
+    "com.adobe.Photoshop": {
+      "extends": "photoshop"
+    },
+    "com.glodonyuntu.cadreadermac": {
+      "extends": "cad"
+    },
+    "com.kangfenmao.CherryStudio": {
+      "extends": "silent"
+    }
+  },
+  "by_name": {
+    "CAD快速看图": "com.glodonyuntu.cadreadermac"
+  }
+}

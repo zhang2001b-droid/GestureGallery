@@ -1,0 +1,31 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  offline-tests:
+    # 需要 macOS：配置校验会 import actions.py（Quartz/AppKit），
+    # 回放用例会 import gesture_daemon（cv2/mediapipe）。
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          # 只装离线测试需要的：手势引擎 + PyObjC + mediapipe
+          pip install "numpy<2" opencv-contrib-python mediapipe==0.10.21 \
+                      matplotlib \
+                      pyobjc-framework-Quartz pyobjc-framework-Cocoa \
+                      pyobjc-framework-ApplicationServices
+
+      - name: Offline regression suite (no camera needed)
+        run: python tests/run_all.py

@@ -1,0 +1,22 @@
+# 虚拟环境（727 MB，各自重建）
+.venv/
+astra_depth/.venv/
+
+# 构建产物（只忽略仓库根部的；astra_depth/dist 是 OpenNI2 产物，要留在仓库里以便复现）
+/build/
+/dist/
+*.spec.bak
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# 采集/标定的临时图片（体积大、可重采；标定结果 calib/*.json 要留）
+calib/color/
+calib/ir/
+calib/depth/
+calib/overlay/

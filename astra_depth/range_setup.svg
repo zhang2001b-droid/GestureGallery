@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <rect width="960" height="600" fill="#f7f8fa"/>
+  <text x="28" y="40" font-size="22" font-weight="700" fill="#1a1f26">Astra Pro 工作距离 / 摆位（俯视）</text>
+  <text x="28" y="66" font-size="14" fill="#5a6572">距离一律从镜头正面那一点量到物体。镜头在你右侧。</text>
+
+  <defs>
+    <clipPath id="leftClip"><rect x="0" y="90" width="800" height="420"/></clipPath>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 z" fill="#8a94a3"/>
+    </marker>
+  </defs>
+
+  <!-- 距离分区（从相机 (800,300) 向左展开），比例 1.25px/cm -->
+  <g clip-path="url(#leftClip)">
+    <circle cx="800" cy="300" r="250" fill="#eaf3ff"/>            <!-- 0–200cm 可用 -->
+    <circle cx="800" cy="300" r="150" fill="#d6f5d6"/>            <!-- 0–120cm 最优外边界 -->
+    <circle cx="800" cy="300" r="62.5" fill="#f7f8fa"/>           <!-- 抠掉内圈，形成 40–120 环 -->
+    <circle cx="800" cy="300" r="44" fill="#ffd9d9"/>             <!-- 0–35cm 盲区 -->
+    <circle cx="800" cy="300" r="44" fill="none" stroke="#e0736f" stroke-dasharray="5 4"/>
+    <circle cx="800" cy="300" r="62.5" fill="none" stroke="#2fa04a" stroke-dasharray="5 4"/>
+    <circle cx="800" cy="300" r="150" fill="none" stroke="#2f7fd0" stroke-dasharray="5 4"/>
+    <circle cx="800" cy="300" r="250" fill="none" stroke="#2f7fd0" stroke-dasharray="5 4"/>
+  </g>
+
+  <!-- 视锥（向左手方向张开） -->
+  <line x1="800" y1="300" x2="579" y2="417" stroke="#8a94a3" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <line x1="800" y1="300" x2="579" y2="183" stroke="#8a94a3" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+  <!-- 相机 -->
+  <circle cx="800" cy="300" r="6" fill="#1a1f26"/>
+  <rect x="806" y="282" width="70" height="36" rx="6" fill="#2b3138"/>
+  <circle cx="812" cy="300" r="4" fill="#61d0ff"/>
+  <circle cx="826" cy="300" r="4" fill="#ffd166"/>
+  <text x="812" y="276" font-size="13" font-weight="600" fill="#2b3138">Astra Pro（深度+彩色）</text>
+  <text x="812" y="338" font-size="12" fill="#5a6572">镜头正面 = 量距基准点</text>
+
+  <!-- 人/手 示意（在 50–100cm 带内，偏左） -->
+  <g>
+    <circle cx="712" cy="300" r="15" fill="#c9d4e2" stroke="#5a6572"/>
+    <text x="712" y="305" font-size="12" text-anchor="middle" fill="#1a1f26">手</text>
+    <text x="712" y="256" font-size="12" text-anchor="middle" fill="#2fa04a" font-weight="600">你的手在这里比划</text>
+    <text x="712" y="274" font-size="11" text-anchor="middle" fill="#5a6572">50–100cm 最佳</text>
+  </g>
+
+  <!-- 区内文字标签 -->
+  <text x="770" y="304" font-size="11" text-anchor="end" fill="#b23b37">盲区</text>
+  <text x="665" y="215" font-size="11" text-anchor="middle" fill="#2f7fd0">120cm 起覆盖变稀</text>
+  <text x="575" y="300" font-size="11" text-anchor="middle" fill="#2f7fd0">200cm 实际上限</text>
+
+  <!-- 底部刻度尺（同一比例） -->
+  <text x="28" y="490" font-size="14" font-weight="600" fill="#1a1f26">距离刻度（cm）</text>
+  <rect x="550" y="500" width="62.5" height="16" fill="#ffd9d9"/>   <!-- 0–35 盲区 -->
+  <rect x="625" y="500" width="100" height="16" fill="#d6f5d6"/>    <!-- 50–100 最佳 -->
+  <rect x="550" y="516" width="250" height="3" fill="#8a94a3"/>
+  <g font-size="12" fill="#1a1f26" text-anchor="middle">
+    <text x="550" y="545">0</text>
+    <text x="594" y="545">35</text>
+    <text x="631" y="545">40</text>
+    <text x="675" y="545">50</text>
+    <text x="738" y="545">100</text>
+    <text x="800" y="545">120</text>
+  </g>
+  <line x1="550" y1="516" x2="550" y2="526" stroke="#8a94a3"/>
+  <line x1="594" y1="516" x2="594" y2="526" stroke="#8a94a3"/>
+  <line x1="631" y1="516" x2="631" y2="526" stroke="#8a94a3"/>
+  <line x1="675" y1="516" x2="675" y2="526" stroke="#8a94a3"/>
+  <line x1="738" y1="516" x2="738" y2="526" stroke="#8a94a3"/>
+  <line x1="800" y1="516" x2="800" y2="526" stroke="#8a94a3"/>
+  <text x="850" y="545" font-size="12" fill="#5a6572">120cm 之后覆盖率下降；&gt;200cm 小目标不可靠</text>
+
+  <text x="28" y="585" font-size="12" fill="#5a6572">红=盲区（贴脸读不到深度）· 绿=最佳手势区 · 蓝=可用范围。镜头在右侧时，画面中心不一定对着你，故“固定中心区域占比”不可靠。</text>
+</svg>
