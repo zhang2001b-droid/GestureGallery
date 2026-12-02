@@ -16,11 +16,18 @@ Everything runs on-device. No network requests, no accounts, no telemetry.
 |---|---|---|
 | Pinch, then open wide (hold 0.35 s) | Zoom in | `⌘+` |
 | Pinch, small open, pinch back | Zoom out | `⌘-` |
-| Index finger up / index + middle together, flip | Previous / next page | `Page Up` / `Page Down` |
+| Palm **toward the camera** / back of hand toward the camera, flex the four fingers twice | Previous / next page | `Page Up` / `Page Down` |
 | Fist, hold still, then move | Pan (scroll or space+drag per app) | scroll wheel |
 | Thumb up (four fingers curled), hold 0.5 s | Fullscreen toggle | `⌃⌘F` |
 | Thumb up, then rotate the wrist horizontal | **Video** fullscreen (site-level) | `f` |
 | V — index and middle apart, hold 0.5 s | Close window | `⌘W` |
+
+Paging is orientation-based (config `swipe_by: "orient"`): keep the hand still and flex
+the four fingers twice, then stop. **Palm toward the lens** = previous page; **back of
+the hand toward the lens** = next page. The two postures are *not* mirror-symmetric in
+what the camera sees — "palm up toward the ceiling" is edge-on and reads weakly, which
+is why that wording was wrong. Turn the palm *toward the camera* (as if pressing a
+handprint) and it reads as strongly as the reverse.
 
 Three parts of this are less obvious than they look:
 
